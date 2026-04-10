@@ -24,15 +24,13 @@ The following **additional** features are implemented:
 - [ ] List anything else that you can get done to improve the app functionality!
 
 ## Video Walkthrough
-
 <div>
-    <a href="https://www.loom.com/share/cc836dfd9a4b48b7a94afca1d36f707c">
+    <a href="https://www.loom.com/share/0c98994b8d6c49cbb9a4a10ba701c994">
     </a>
-    <a href="https://www.loom.com/share/cc836dfd9a4b48b7a94afca1d36f707c">
-      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/cc836dfd9a4b48b7a94afca1d36f707c-1aabc0c8fffffea9-full-play.gif#t=0.1">
+    <a href="https://www.loom.com/share/0c98994b8d6c49cbb9a4a10ba701c994">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/0c98994b8d6c49cbb9a4a10ba701c994-50157136fba554a8-full-play.gif#t=0.1">
     </a>
   </div>
-
 [Guide]](https://www.youtube.com/watch?v=GA92eKlYio4) .
 
 ## Notes
